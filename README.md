@@ -1,4 +1,4 @@
-# dash-plugin-template
+# dash-ai-plugin-template
 
 > A starter template for building [Dash](https://github.com/Roninito/dash) plugins.
 
@@ -6,15 +6,15 @@
 
 ```bash
 # 1. Clone or use this template
-gh repo create my-dash-plugin --template Roninito/dash-plugin-template --clone
-cd my-dash-plugin
+gh repo create my-dash-ai-plugin --template Roninito/dash-ai-plugin-template --clone
+cd my-dash-ai-plugin
 
 # 2. Rename the plugin
-#    Edit index.js and change "my-dash-plugin" to your plugin's name
+#    Edit index.js and change "my-dash-ai-plugin" to your plugin's name
 
 # 3. Install into Dash
-mkdir -p ~/.dash/plugins/my-dash-plugin
-cp index.js ~/.dash/plugins/my-dash-plugin/
+mkdir -p ~/.dash/plugins/my-dash-ai-plugin
+cp index.js ~/.dash/plugins/my-dash-ai-plugin/
 
 # 4. Restart Dash — your /hello command is live
 ```
@@ -25,7 +25,7 @@ A Dash plugin is a single `index.js` file that exports an object:
 
 ```
 ~/.dash/plugins/
-└── my-dash-plugin/
+└── my-dash-ai-plugin/
     └── index.js       ← your plugin
 ```
 
@@ -97,12 +97,12 @@ initialize(context) {
 
 ## Publishing your plugin to the Marketplace
 
-Dash has a built-in Plugin Marketplace that searches GitHub for repos tagged with the `dash-plugin` topic. To list your plugin:
+Dash has a built-in Plugin Marketplace that searches GitHub for repos tagged with the `dash-ai-plugin` topic. To list your plugin:
 
 1. **Push your plugin to GitHub.**
-2. **Add the `dash-plugin` topic** to your repo (Settings → Topics, or via CLI):
+2. **Add the `dash-ai-plugin` topic** to your repo (Settings → Topics, or via CLI):
    ```bash
-   gh repo edit --add-topic dash-plugin
+   gh repo edit --add-topic dash-ai-plugin
    ```
 3. **That's it.** Your plugin will appear in the Dash marketplace within minutes.
 
@@ -114,11 +114,11 @@ These fields are shown in the marketplace listing:
 
 ```json
 {
-  "name": "my-dash-plugin",
+  "name": "my-dash-ai-plugin",
   "version": "1.0.0",
   "description": "One-line description shown in the marketplace",
   "main": "index.js",
-  "keywords": ["dash-plugin"]
+  "keywords": ["dash-ai-plugin"]
 }
 ```
 
