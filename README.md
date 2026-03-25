@@ -1,12 +1,12 @@
 # dash-plugin-template
 
-> A starter template for building [Dash](https://github.com/yourusername/dash) plugins.
+> A starter template for building [Dash](https://github.com/Roninito/dash) plugins.
 
 ## Quick start
 
 ```bash
 # 1. Clone or use this template
-gh repo create my-dash-plugin --template yourusername/dash-plugin-template --clone
+gh repo create my-dash-plugin --template Roninito/dash-plugin-template --clone
 cd my-dash-plugin
 
 # 2. Rename the plugin
@@ -95,10 +95,38 @@ initialize(context) {
 }
 ```
 
-## Publishing
+## Publishing your plugin to the Marketplace
 
-1. Push to GitHub with the `dash-plugin` topic
-2. Users install by cloning into `~/.dash/plugins/<name>/`
+Dash has a built-in Plugin Marketplace that searches GitHub for repos tagged with the `dash-plugin` topic. To list your plugin:
+
+1. **Push your plugin to GitHub.**
+2. **Add the `dash-plugin` topic** to your repo (Settings → Topics, or via CLI):
+   ```bash
+   gh repo edit --add-topic dash-plugin
+   ```
+3. **That's it.** Your plugin will appear in the Dash marketplace within minutes.
+
+Users can install your plugin directly from inside Dash — no manual copying required.
+
+### Recommended `package.json` fields
+
+These fields are shown in the marketplace listing:
+
+```json
+{
+  "name": "my-dash-plugin",
+  "version": "1.0.0",
+  "description": "One-line description shown in the marketplace",
+  "main": "index.js",
+  "keywords": ["dash-plugin"]
+}
+```
+
+### Tips
+
+- Keep `index.js` as the entry point (required by the plugin loader).
+- Version your releases with git tags.
+- A clear `README.md` helps users understand what your plugin does.
 
 ## License
 
