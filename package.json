@@ -1,0 +1,9 @@
+{
+  "name": "dash-plugin-my-dash-plugin",
+  "version": "1.0.0",
+  "description": "A plugin for the Dash terminal app",
+  "main": "index.js",
+  "keywords": ["dash", "dash-plugin", "terminal"],
+  "author": "",
+  "license": "MIT"
+}
